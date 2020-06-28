@@ -1,7 +1,7 @@
-# A. Analyse et conception
+## A. Analyse et conception
 
-# B. Implémentation et robustesse
+## B. Implémentation et robustesse
 
-# C. Documentation
+## C. Documentation
 
-# D. Bilan
+## D. Bilan
