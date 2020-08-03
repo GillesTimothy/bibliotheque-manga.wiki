@@ -7,6 +7,8 @@
  - [architecture MVC](https://github.com/GillesTimothy/bibliotheque-manga/wiki/A.5-Architecture-MVC)
  - [collection](https://github.com/GillesTimothy/bibliotheque-manga/wiki/A.6-Collection)
  - [interface graphique](https://github.com/GillesTimothy/bibliotheque-manga/wiki/A.7-Interface-graphique)
+ - [base de données](https://github.com/GillesTimothy/bibliotheque-manga/wiki/A.8-Base-de-données)
+
 
 ## B. Implémentation et robustesse
 
