@@ -1,13 +1,10 @@
 ## A.7 Interface graphique
 
-Pour l'interface graphique de mon application java, j'ai décider d'utiliser le framawork javaFX.
+Pour l'interface graphique de mon application java, j'ai décider d'utiliser java swing
 
-### Différents possibilité + choix :
+![0](https://cdn.discordapp.com/attachments/651092964528881684/742012698597785680/Capture_decran_105.png)
 
-### Avantage : 
+![1](https://cdn.discordapp.com/attachments/651092964528881684/742011898647806062/bm1.PNG)
 
-### SceneBuilder : 
+![2](https://cdn.discordapp.com/attachments/651092964528881684/742011913315024896/bm2.PNG)
 
-![scene builder](https://cdn.discordapp.com/attachments/651092964528881684/728667999082512396/Capture_decran_101.png)
-
-### Mon interface graphique : 
