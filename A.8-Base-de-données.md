@@ -1,9 +1,7 @@
 Création d'une nouvelle base de données "collection"
 
--> 2 tables
-1. utilisateur
-2. manga
+-> 1 seule table
 
-![a](https://cdn.discordapp.com/attachments/651092964528881684/739800304941400104/utilisateurDB.PNG)
+1. manga
 
 ![z](https://cdn.discordapp.com/attachments/651092964528881684/739800346242842675/mangaDB.PNG)
