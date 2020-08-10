@@ -4,6 +4,11 @@ Je n'ai pas implémenté de collection au cours de mon projet mais j'ai tout de 
 
 Lors de mon passage vers le pattern mvc j'ai essayé une solution.
 
+* avantage de l'arrayList : 
+
+1. on ne doit pas définir de taille au préalable. La collection peut donc s'agrandir et diminuer sans problème.
+2. on peut y insérer des différents types de valeurs (pour mon cas Integer et String)
+
 * une arrayList a deux dimension : 
 
 l'objectif étant de créer un array d'array.
