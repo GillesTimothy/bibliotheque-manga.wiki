@@ -27,6 +27,8 @@ L'interface utilisateur a été conçu de sorte a ce que tout les fonctionnalit�
 * Il est possible de faire des recherches dans la collection sur base du nom de l'auteur ou du titre du manga. L'utilisateur veut pouvoir accéder directement au information d'un manga précis en tapant son titre (ex avoir le nombre de tome). L'utilisateur veut également pouvoir avoir une liste des manga réalisé pour un même auteur (s'il aime sont style de scénario ou de dessins).
 * Faire une recherche sur le nombre de tomes d'un manga ne m'a pas paru pertinent.
 
+* Les informations sur la fenêtre ne sont pas trop condensée et permettent une bonne visibilité.
+* Le fond d'écran rappelle l'univers manga et se fond parfaitement en arrière plan pour un design élégant de l'application.
 
 
 
