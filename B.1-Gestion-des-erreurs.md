@@ -16,3 +16,15 @@ B.1 Gestion des erreurs
 * message d'erreur qui apparait en console : 
 
 ![ge3](https://cdn.discordapp.com/attachments/651092964528881684/740667109167726712/gestionerreur3.PNG)
+
+***
+
+![1](https://cdn.discordapp.com/attachments/651092964528881684/742691561346957343/eception.PNG)
+
+![2](https://cdn.discordapp.com/attachments/651092964528881684/742691560294187038/exeption2.PNG)
+
+la gestion des exceptions permet à l'utilisateur de ne pas introduire 2 fois le même manga dans sa collection.
+
+![3](https://cdn.discordapp.com/attachments/651092964528881684/742692194288140338/Capture_decran_110.png)
+
+l'id et le titre permettent l'affichage du message d'erreur comme il sont primary key dans ma base de données.
