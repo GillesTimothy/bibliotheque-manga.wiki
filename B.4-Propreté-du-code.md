@@ -4,6 +4,8 @@ B.4 Propreté du code
 
 ![refac](https://cdn.discordapp.com/attachments/651092964528881684/742697947816394812/Capture_decran_111.png)
 
+utilisation du "rename" pour attribuer directement un nouveau nom a toute les référence à l'éléments dans l'espace de travail.
+
 * propreté du code
 
 http://www.jslint.com/
