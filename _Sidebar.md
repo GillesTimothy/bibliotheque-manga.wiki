@@ -18,7 +18,7 @@
 ## C. Documentation
 
  - [javadoc](https://github.com/GillesTimothy/bibliotheque-manga/wiki/C.1-Javadoc)
- - [manuek d'instalation](https://github.com/GillesTimothy/bibliotheque-manga/wiki/C.2-Manuel-d'installation)
+ - [manuel d'instalation](https://github.com/GillesTimothy/bibliotheque-manga/wiki/C.2-Manuel-d'installation)
 
 ## D. Bilan
 
