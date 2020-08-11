@@ -16,4 +16,8 @@ les attribut de la classe sont "protected" -> ils ne sont accessible que par la 
 
 ![123](https://cdn.discordapp.com/attachments/651092964528881684/742387850753998919/stat23.PNG)
 
-* Faire de l'héritage sur cette classe permet de récupérer la fenêtre qui s'ouvre et de simplement changer les valeurs qu'elle affiche avec la classe fille.
+Faire de l'héritage sur cette classe permet de récupérer la fenêtre qui s'ouvre et de simplement changer les valeurs qu'elle affiche avec la classe fille.
+
+* Interface implémenté : 
+
+![zerthgf](https://cdn.discordapp.com/attachments/651092964528881684/742776212035993700/interface.PNG)
