@@ -9,13 +9,17 @@ D.4 Bonus
 ![2](https://cdn.discordapp.com/attachments/651092964528881684/743094268796731502/Capture_decran_116.png)
 
 `create database collection;`
+
 `use collection;`
 
 création d'une table utilisateur qui pourrais être utilisé dans une amélioration de l'application.
 
 `Create Table utilisateur (id INT, Nom VARCHAR(50), Prenom VARCHAR(50), Pseud VARCHAR(50), Mdp varchar(20));`
+
 `Create Table manga (id INT, Titre VARCHAR(50), Auteur VARCHAR(50), NbrTome INT, Status VARCHAR(20));`
+
 `show tables;`
+
 `describe manga;`
 
 J'ai défini les primary key depuis l'interface phpMyAdmin.
