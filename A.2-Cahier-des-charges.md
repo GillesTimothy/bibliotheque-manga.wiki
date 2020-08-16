@@ -28,20 +28,20 @@ les Users Story ont été classé par ordre d'importance.
 
 2. En tant qu'utilisateur, je veux pouvoir ajouter un manga à ma collection avec un bouton ("ajouter") afin  de pouvoir agrandir ma collection et d'être à jour dans mes achats.
 
-3. En tant qu'utilisateur, je veux pouvoir modifier un manga de ma collection avec un bouton ("modifier") afin de pouvoir modifier le nombre de tome que je possède après un achat et pour pouvoir modifier le statut (en cours -> terminer) si j'ai acheté le dernier tome de la série.
+3. En tant qu'utilisateur, je veux pouvoir modifier un manga de ma collection avec un bouton ("modifier") afin de pouvoir modifier le nombre de tomes que je possède après un achat et pour pouvoir modifier le statut (en cours -> terminer) si j'ai acheté le dernier tome de la série.
 
 4. En tant qu'utilisateur, je veux pouvoir supprimer un manga a ma collection avec un bouton ("supprimer") afin  de pouvoir mettre à jour ma collection si je décide de me séparer d'un manga.
 
 5. En tant qu'utilisateur, je veux pouvoir rechercher un manga dans ma collection afin de pouvoir gagner du temps si je dois le modifier ou le supprimer de ma collection.
 
-6. En tant qu'utilisateur, je veux pouvoir afficher uniquement les mangas en cours afin de voir les mangas que j'ai déjà entamés et dont je pourrais acheter la suite si j'ai bien accroché a l'histoire.
+6. En tant qu'utilisateur, je veux pouvoir afficher uniquement les mangas en cours afin de voir les mangas que j'ai déjà entamés et dont je pourrais acheter la suite si j'ai bien accroché à l'histoire.
 
-7. En tant qu'utilisateur, je veux pourvoir lancer mon application depuis mon bureau avec un exécutable afin de facilité mon utilisation de l'application et de gagner du temps. 
+7. En tant qu'utilisateur, je veux pourvoir lancer mon application depuis mon bureau avec un exécutable afin de faciliter mon utilisation de l'application et de gagner du temps. 
 
-8. En tant qu'utilisateur, je veux pouvoir afficher uniquement les mangas terminer afin de voir les mangas que j'ai terminer dans ma collection.
+8. En tant qu'utilisateur, je veux pouvoir afficher uniquement les mangas terminés afin de voir les mangas que j'ai terminé dans ma collection.
 
-9. En tant qu'utilisateur, je veux pourvoir rechercher un auteur afin de pourvoir afficher toutes les œuvres que je possède de cet auteur si j'aime bien son style de dessin ou de scénario.
+9. En tant qu'utilisateur, je veux pourvoir rechercher un auteur afin de pourvoir afficher toutes les œuvres que je possède de cet auteur si j'aime bien son style de dessins ou de scénarios.
 
-10. En tant qu'utilisateur je veux pourvoir afficher quelques statistique sur ma collection en cliquant sur un bouton ("statistique") afin de connaitre le nombre de tome que je possède ainsi que le nombre de manga dans ma collection.
+10. En tant qu'utilisateur je veux pourvoir afficher quelques statistiques sur ma collection en cliquant sur un bouton ("statistique") afin de connaitre le nombre de tomes que je possède ainsi que le nombre de mangas dans ma collection.
 
 
