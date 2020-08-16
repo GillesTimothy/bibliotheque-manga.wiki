@@ -6,7 +6,7 @@ Dans le cadre du cours de Développement Informatique Avancé : Application, il 
 
 Application java sur la gestion de ma bibliothèque manga.
 
-Comme son nom l'indique il s'agit d'une application de gestion. Elle sera reliée a une base de données.
+Comme son nom l'indique il s'agit d'une application de gestion. Elle sera reliée a une base de données. L'application permettra de gérer une bibliothèque grâce à des ajout, retrait, modification etc et apportera également une possibilité de faire des recherche directement dans la collection.
 
 * Objectif : 
 
