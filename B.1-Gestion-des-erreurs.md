@@ -1,3 +1,12 @@
+B.1 Encapsulation
+
+les attributs de mes classes sont tous privés à l'exeption de ceux de la classe statistique.
+
+* attributs privés - ne peut être utilisé que par la classe elle même.
+
+Les attributs de la classe statistique sont "protected" c'est à dire qu'il sont accessible par la classe elle même et par d’éventuelle classe héritières. La classe statistiqueNote hérite de la classe statistique.
+
+
 B.1 Gestion des erreurs
 
 * erreur gérer par des try/catch :
