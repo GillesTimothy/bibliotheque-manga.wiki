@@ -23,3 +23,6 @@ l'indentation est correcte pour toute les classes du projet
 ![in1](https://cdn.discordapp.com/attachments/651092964528881684/742777331097272422/indentation.PNG)
 
 ![in2](https://cdn.discordapp.com/attachments/651092964528881684/742777318640189460/indentation2.PNG)
+
+* le code dans sont ensemble est assez aéré.
+* le code est bien structuré ( import - attributs - méthodes )
