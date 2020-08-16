@@ -2,17 +2,17 @@ D.4 Bonus
 
 1. Client réel
 
-Le projet à été supervisé par un client réel et moi même. Le client est un jeune de 15 ans passionné de manga qui possède un collection de plus de 300 manga. Il m'a demandé de lui réaliser une application qui lui servira à gérer sa bibliothèque de manga. J'ai des lors essayer d'intégrer ce sujet à mon projet de programmation java. Comme java est souvent utilisé pour des application de gestion j'ai decidé de me mettre dans la réalisation de cette application de gestion de bibliothèque manga.
+Le projet a été supervisé par un client réel et moi même. Le client est un jeune de 15 ans passionné de manga qui possède une collection de plus de 300 mangas. Il m'a demandé de lui réaliser une application qui lui servira à gérer sa bibliothèque de manga. J'ai dès lors essayer d'intégrer ce sujet à mon projet de programmation java. Comme java est souvent utilisé pour des applications de gestion j'ai décidé de me mettre dans la réalisation de cette application de gestion de bibliothèque manga.
 
-Nous avons réalisé à deux les besoins client avec les différentes user story.
+Nous avons réalisé à deux les besoins client avec les différentes users stories.
 
-Nous n'avons pas eu beaucoup de contact aucours de la production de l'application. Il m'a envoyer toutes les nformation sur sa collection pour que je puisse déjà les mettres dans la base de données pour que la démonstration soit la plus proche de la réalité possible. 
+Nous n'avons pas eu beaucoup de contact au cours de la production de l'application. Il m'a envoyé toutes les informations sur sa collection pour que je puisse déjà les mettre dans la base de données pour que la démonstration soit la plus proche de la réalité possible. 
 
 Il est satisfait du résultat obtenu.
 
 2. Base de données
 
-Pour se projet j'ai décider de mettre en place une base de données mysql en local pour pouvoir y stocké les information concernant la collection. La base de données est assez simple et ne se constitue que d'une seule table "manga"
+Pour ce projet j'ai décidé de mettre en place une base de données mysql en local pour pouvoir y stocker les informations concernant la collection. La base de données est assez simple et ne se constitue que d'une seule table "manga"
 
 Je suis passé par wampserveur pour sa simplicité d'utilisation.
 
@@ -26,7 +26,7 @@ Création de la base de données depuis la console :
 
 `use collection;`
 
-création d'une table utilisateur qui pourrais être utilisé dans une amélioration de l'application.
+création d'une table utilisateur qui pourrait être utilisée dans une amélioration de l'application.
 
 `Create Table utilisateur (id INT, Nom VARCHAR(50), Prenom VARCHAR(50), Pseud VARCHAR(50), Mdp varchar(20));`
 
@@ -36,15 +36,15 @@ création d'une table utilisateur qui pourrais être utilisé dans une améliora
 
 `describe manga;`
 
-J'ai défini les primary key depuis l'interface phpMyAdmin.
+J'ai définit les primary key depuis l'interface phpMyAdmin.
 
-Wampserveur propose également d’accéder a la base de  données depuis l'interface phpmyadmin. Permet d'avoir une meilleur vue sur votre base de données, de la modifier, de définir vos clés primaires etc..
+Wampserveur propose également d’accéder à la base de données depuis l'interface phpmyadmin, qui permet d'avoir une meilleure vue sur votre base de données, de la modifier, de définir vos clés primaires etc..
 
 ![3](https://cdn.discordapp.com/attachments/651092964528881684/743096333560315914/Capture_decran_117.png)
 
 3. Executable .jar
 
-Création d'un exécutable .jar pour le lancement de l'application sans passé par l'éditeur de texte eclypse ou autre. Il suffira de cliquer sur cet exécutable pour lancer l'application directement depuis votre bureau.
+Création d'un exécutable .jar pour le lancement de l'application sans passer par l'éditeur de texte eclypse ou autres. Il suffira de cliquer sur cet exécutable pour lancer l'application directement depuis votre bureau.
 
 ![exec1](https://cdn.discordapp.com/attachments/651092964528881684/743096023936925809/Capture_decran_120.png)
 
