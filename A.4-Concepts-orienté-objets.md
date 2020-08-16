@@ -6,7 +6,7 @@ Dans mon application, la classe statistiqueNote va hériter de la classe statist
 
 1. la classe statistique va mettre en place l'interface graphique d'une fenêtre qui apparaît quand on clique sur le bouton statistique sur l'écran principal.
 
-les attribu^ts de la classe sont "protected" -> ils ne sont accessibles que par la classe elle-même et d'éventuel classe héritière.
+les attributs de la classe sont "protected" -> ils ne sont accessibles que par la classe elle-même et d'éventuel classe héritière.
 
 ![1](https://cdn.discordapp.com/attachments/651092964528881684/742375421915693066/Capture_decran_109.png)
 
