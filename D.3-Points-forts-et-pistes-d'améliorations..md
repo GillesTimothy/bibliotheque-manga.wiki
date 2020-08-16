@@ -15,3 +15,6 @@ D.3 Points forts et pistes d'améliorations.
  - possibilité de trier les manga en fonction du système de cotation.
  - amélioration du design avec l'utilisation d'image pour la représentation des manga de la collection.
  - possibilité d'ajout de futur manga de la collection (une liste de futur achat).
+ - amélioration de la fonction statistique de l'application, avec plus d'information.
+ - mise en place d'une interface profil pour l'utilisateur qui comprendrai des informations comme son manga préférer, son auteur préférer etc..
+
