@@ -2,15 +2,15 @@ A.4 Concepts orienté-objets
 
 * héritage
 
-Dans mon application, la classe statistiqueNote va hériter de la classe statisque.
+Dans mon application, la classe statistiqueNote va hériter de la classe statistique.
 
-1. la classe statistique va mettre en place l'interface graphique d'une fenêtre qui apparait quand on clique sur le bouton statistique sur l'écran principal.
+1. la classe statistique va mettre en place l'interface graphique d'une fenêtre qui apparaît quand on clique sur le bouton statistique sur l'écran principal.
 
-les attribut de la classe sont "protected" -> ils ne sont accessible que par la classe elle même et d'éventuel classe héritière.
+les attribu^ts de la classe sont "protected" -> ils ne sont accessibles que par la classe elle-même et d'éventuel classe héritière.
 
 ![1](https://cdn.discordapp.com/attachments/651092964528881684/742375421915693066/Capture_decran_109.png)
 
-2. La classe statistiqueNote va alors hérité de tout les attribut et méthode de cette classe.
+2. La classe statistiqueNote va alors hériter de tous les attributs et méthodes de cette classe.
 
 3. La classe statistiqueNote va alors définir les valeurs des champs Label et va interagir avec la base de données pour afficher la statistique demandée. (par exemple le nombre de manga "enCours"
 
@@ -18,6 +18,6 @@ les attribut de la classe sont "protected" -> ils ne sont accessible que par la 
 
 Faire de l'héritage sur cette classe permet de récupérer la fenêtre qui s'ouvre et de simplement changer les valeurs qu'elle affiche avec la classe fille.
 
-* Interface implémenté : 
+* Interface implémentée : 
 
 ![zerthgf](https://cdn.discordapp.com/attachments/651092964528881684/742776212035993700/interface.PNG)
