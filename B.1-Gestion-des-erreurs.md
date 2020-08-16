@@ -1,4 +1,4 @@
-B.1 Encapsulation
+## B.1 Encapsulation
 
 les attributs de mes classes sont tous privés à l'exeption de ceux de la classe statistique.
 
@@ -7,7 +7,7 @@ les attributs de mes classes sont tous privés à l'exeption de ceux de la class
 Les attributs de la classe statistique sont "protected" c'est à dire qu'il sont accessible par la classe elle même et par d’éventuelle classe héritières. La classe statistiqueNote hérite de la classe statistique.
 
 
-B.1 Gestion des erreurs
+## B.1 Gestion des erreurs
 
 * erreur gérer par des try/catch :
 
@@ -37,3 +37,9 @@ la gestion des exceptions permet à l'utilisateur de ne pas introduire 2 fois le
 ![3](https://cdn.discordapp.com/attachments/651092964528881684/742692194288140338/Capture_decran_110.png)
 
 l'id et le titre permettent l'affichage du message d'erreur comme il sont primary key dans ma base de données.
+
+## B.1 Spécification des méthodes
+
+les méthodes sont spécifiées au format javadoc.
+
+![134](https://cdn.discordapp.com/attachments/651092964528881684/744495352496783430/spec.PNG)
