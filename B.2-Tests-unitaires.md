@@ -1,6 +1,6 @@
 B.2 Tests unitaires
 
-Mon code est pauvre en test unitaire. Je n'ai pas réussit à les implémenter car mes méthodes dépendent principalement d'interaction avec la base de données.
+Mon code est pauvre en test unitaire. Je n'ai pas réussi à les implémenter car mes méthodes dépendent principalement d'interaction avec la base de données.
 
 J'ai créé une classe collection lors de mon passage en mvc sur laquelle j'ai pu réaliser des tests classiques.
 
