@@ -51,3 +51,7 @@ Création d'un exécutable .jar pour le lancement de l'application sans passé p
 ![exec](https://cdn.discordapp.com/attachments/651092964528881684/743094511865167872/iconeBureau.PNG)
 
 /!\ il faut vérifier que le service base de données est lancé.
+
+![5](https://cdn.discordapp.com/attachments/651092964528881684/743094269165699092/Capture_decran_118.png)
+
+![6](https://cdn.discordapp.com/attachments/651092964528881684/743094275587309648/Capture_decran_119.png)
