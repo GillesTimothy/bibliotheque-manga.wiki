@@ -3,9 +3,9 @@ D.3 Points forts et pistes d'améliorations.
 1. Point fort : 
 
 * Interface graphique attractif pour le client et facile d'utilisation.
-* Nombreuse fonctionnalité pour le client.
+* Nombreuses fonctionnalités pour le client.
 * Executable de bureau pour le lancement de l'application.
-* Ne nécessite pas de sécurité vis-à-vis de la base de données comme on travaile en local.
+* Ne nécessite pas de sécurité vis-à-vis de la base de données comme on travaille en local.
 
 2. Amélioration : 
 
