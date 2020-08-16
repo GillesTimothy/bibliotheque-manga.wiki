@@ -6,4 +6,4 @@ Toute les fonctionnalité demandé par mon client sont fonctionnelles et ont ét
 
 * par rapport au attentes du projet : 
 
-Bien que le projet soit fonctionnel et réponde au besoin du client certaine contrainte imposées non pas été respecté pour la mise en place de ce projet tel que l'utilisation du pattern MVC et l'utilisation d'une collection. En ce qu'il concerne la qualité du code elle est assez simpliste. Les méthodes interroge directement la base de données, ce qui fonctionne mais diffère un peu de notre méthode de travail en classe.
+Bien que le projet soit fonctionnel et réponde au besoin du client certaine contrainte imposées non pas été respecté pour la mise en place de ce projet tel que l'utilisation du pattern MVC et l'utilisation d'une collection. En ce qu'il concerne la qualité du code elle est assez simpliste. Les méthodes interroge directement la base de données, ce qui fonctionne mais diffère un peu de notre méthode de travail en classe. Le code est cependant bien structuré et compréhensible.
