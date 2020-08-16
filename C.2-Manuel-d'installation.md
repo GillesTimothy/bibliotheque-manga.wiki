@@ -4,7 +4,7 @@ C.2 Manuel d'installation
 
 ![1](https://cdn.discordapp.com/attachments/651092964528881684/743094266468761681/mode1.PNG)
 
-2. Téléchargement de wampserver pour la mise en place d'une base de données local.
+2. Téléchargement de wampserver pour la mise en place d'une base de données locale.
 
 ![2](https://cdn.discordapp.com/attachments/651092964528881684/743094267488239703/mode2.PNG)
 
@@ -14,7 +14,7 @@ C.2 Manuel d'installation
 
 le script pour la création de la base de données :  [bdd](https://github.com/GillesTimothy/bibliotheque-manga/blob/master/collectionBDScript.txt)
 
-4. On peut utilisé l'executable .jar pour lancer l'application.
+4. On peut utiliser l'executable .jar pour lancer l'application.
 
 ![4](https://cdn.discordapp.com/attachments/651092964528881684/743094511865167872/iconeBureau.PNG)
 
