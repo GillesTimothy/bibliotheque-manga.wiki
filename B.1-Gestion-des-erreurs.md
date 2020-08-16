@@ -1,10 +1,10 @@
 ## B.1 Encapsulation
 
-les attributs de mes classes sont tous privés à l'exeption de ceux de la classe statistique.
+les attributs de mes classes sont tous privés à l'exception de ceux de la classe statistique.
 
-* attributs privés - ne peut être utilisé que par la classe elle même.
+* attributs privés - ne peuvent être utilisés que par la classe elle-même.
 
-Les attributs de la classe statistique sont "protected" c'est à dire qu'il sont accessible par la classe elle même et par d’éventuelle classe héritières. La classe statistiqueNote hérite de la classe statistique.
+Les attributs de la classe statistique sont "protected" c'est-à-dire qui sont accessible par la classe elle-même et par d’éventuelles classes héritières. La classe statistiqueNote hérite de la classe statistique.
 
 
 ## B.1 Gestion des erreurs
@@ -22,7 +22,7 @@ Les attributs de la classe statistique sont "protected" c'est à dire qu'il sont
 
 ***
 
-* message d'erreur qui apparait en console : 
+* message d'erreur qui apparaît en console : 
 
 ![ge3](https://cdn.discordapp.com/attachments/651092964528881684/740667109167726712/gestionerreur3.PNG)
 
@@ -36,7 +36,7 @@ la gestion des exceptions permet à l'utilisateur de ne pas introduire 2 fois le
 
 ![3](https://cdn.discordapp.com/attachments/651092964528881684/742692194288140338/Capture_decran_110.png)
 
-l'id et le titre permettent l'affichage du message d'erreur comme il sont primary key dans ma base de données.
+l'id et le titre permettent l'affichage du message d'erreur comme ils sont primary key dans ma base de données.
 
 ## B.1 Spécification des méthodes
 
