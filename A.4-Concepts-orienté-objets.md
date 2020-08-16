@@ -24,6 +24,6 @@ Faire de l'héritage sur cette classe permet de récupérer la fenêtre qui s'ou
 
 ![54](https://cdn.discordapp.com/attachments/651092964528881684/744665765717868615/impl.PNG)
 
-ma classe gestionCollection implémente directement des interfaces via les méthodes "MouseClicked" "ActionPerformed" etc en placant en paramètre : "java.awt.event.ActionEvent evt"
+ma classe gestionCollection implémente directement des interfaces via les méthodes "MouseClicked" "ActionPerformed" etc en plaçant en paramètre : "java.awt.event.ActionEvent evt"
 
 ![76543](https://cdn.discordapp.com/attachments/651092964528881684/744666393890521098/implll.PNG)
